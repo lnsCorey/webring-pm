@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lns.github.io/webring-pm",
+  "did": "did:web:lns.github.io:webring-pm",
+  "updatedAt": "2026-12-04T17:30:15.002Z",
+  "endpoints": {
+    "did": "/.well-known/did.json",
+    "profile": "/api/profile.json",
+    "albums": "/api/albums.json",
+    "items": "/api/items.json",
+    "connections": "/api/connections.json"
+  },
+  "stats": {
+    "albumCount": 0,
+    "photoCount": 0,
+    "itemCount": 0,
+    "friendCount": 0,
+    "webringCount": 0
+  },
+  "documents": {
+    "did": {
+      "sha256": "303c11c930447c2497a9e8f71e8399b5403e44c938b2046f03ee382eabfc8873"
+    },
+    "profile": {
+      "sha256": "11277634d56252f2fd34fa95f704c15b6cf1280b283d68f1dcce9769f8d78735"
+    },
+    "albums": {
+      "sha256": "e97aa9f3c866a71e173de3c8429619c2a289a3dcf005bc157f3937cb586e86e5"
+    },
+    "items": {
+      "sha256": "ee083ecd87f5f527b25f7d7ffd69cdabea6a9fdb87eb7c6ce787373678eb27ad"
+    },
+    "connections": {
+      "sha256": "4d27c92e33aab6508eee376ccdaf0a82f82cb1eef200536eb235989daa58720c"
+    }
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T17:30:15.002Z",
+    "verificationMethod": "did:web:lns.github.io:webring-pm#key-1",
+    "signatureValue": "GFAPfBKxut3te1W_G1mux20vyPbQzY_shA4u8nHXQaSqwGhDxoFK9m2DLZn2LsAjHq_C6HLlf1n4vwpq0L9tBA"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lns.github.io/webring-pm",
+  "did": "did:web:lns.github.io:webring-pm",
+  "updatedAt": "2026-12-04T17:30:15.002Z",
+  "albums": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T17:30:15.002Z",
+    "verificationMethod": "did:web:lns.github.io:webring-pm#key-1",
+    "signatureValue": "gz8vYjs_hOvIQ3qoNd5dAZ0yyt27Wb8degGYA20JhfAes1Ysz4-7XMzULs1a9N96oUggPkl1xOz7yywiLwlOCw"
+  }
+}
