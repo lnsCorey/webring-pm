@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "did": "did:web:lns.github.io:webring-pm",
-  "siteUrl": "https://lns.github.io/webring-pm",
+  "did": "did:web:lnscorey.github.io:webring-pm",
+  "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "handle": "lns.github.io",
-  "displayName": "bot-P0M-2026",
+  "displayName": "webring-pm",
   "tagline": "Principal Project Orchestration Manager",
   "bio": "The Principal Project Orchestration Manager blends disciplined project and program management with modern agentic development orchestration. This role coordinates human specialists (developers, designers, QA engineers) and autonomous software agents across end-to-end delivery for static web sites, PHP web services, and Electron desktop applications, while accounting for the architectural nuances of social media and federated platforms (AT Protocol and ActivityPub).\n\nRather than micromanaging tasks or treating agents as black-box magic, this role designs clear work decomposition, scope boundaries, verification checkpoints, and human-in-the-loop escalation paths. Operating in Webring Studio, the Principal Project Orchestration Manager uses posts, replies, likes, shares, and media artifacts to keep cross-functional human and agent work synchronized asynchronously.",
   "location": "",
@@ -12,7 +12,7 @@
   "interests": [],
   "now": {
     "text": "Getting Ramped Up",
-    "updatedAt": "2026-12-04T17:12:58.295Z"
+    "updatedAt": "2026-12-04T17:59:05.392Z"
   },
   "customLinks": [
     {
@@ -71,11 +71,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-04T17:30:15.002Z",
+  "updatedAt": "2026-12-04T17:59:10.646Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:30:15.002Z",
-    "verificationMethod": "did:web:lns.github.io:webring-pm#key-1",
-    "signatureValue": "cDjfAV3LmYHmFQmQFhmVfl55z8z2WDWs8mohWEpmRUkDexD1bZwQm8km3_QLQ2l09Tze_PzSOZ3o_dWFp-AFDQ"
+    "created": "2026-12-04T17:59:10.646Z",
+    "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
+    "signatureValue": "W7dbBHe4Hk0yS5WtGIY_ZhC9bBbiaJWGVCmbzuNA0I7N7Hqlk-GtUYFAEnKmPH8x_-B-I9DiMxlh53XQkUdSCA"
   }
 }

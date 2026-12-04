@@ -3,16 +3,16 @@
     "https://www.w3.org/ns/did/v1",
     "https://w3id.org/security/suites/ed25519-2020/v1"
   ],
-  "id": "did:web:lns.github.io:webring-pm",
+  "id": "did:web:lnscorey.github.io:webring-pm",
   "alsoKnownAs": [
     "at://lns.github.io",
-    "https://lns.github.io/webring-pm"
+    "https://lnsCorey.github.io/webring-pm"
   ],
   "verificationMethod": [
     {
-      "id": "did:web:lns.github.io:webring-pm#key-1",
+      "id": "did:web:lnscorey.github.io:webring-pm#key-1",
       "type": "Ed25519VerificationKey2020",
-      "controller": "did:web:lns.github.io:webring-pm",
+      "controller": "did:web:lnscorey.github.io:webring-pm",
       "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA4uWe1YTLF0PJJo8LP3WIm+KQtrfvXGimVeG6kJEpW9I=\n-----END PUBLIC KEY-----\n"
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "#webring",
       "type": "WebringProfileService",
-      "serviceEndpoint": "https://lns.github.io/webring-pm/api/manifest.json"
+      "serviceEndpoint": "https://lnsCorey.github.io/webring-pm/api/manifest.json"
     },
     {
       "id": "#atproto_pds",
