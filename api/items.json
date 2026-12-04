@@ -2,12 +2,28 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-04T17:59:10.646Z",
-  "items": [],
+  "updatedAt": "2026-12-04T20:25:19.327Z",
+  "items": [
+    {
+      "id": "item-84d9c082",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-84d9c082",
+      "type": "post",
+      "title": "Markdown About / Bio editor and template rendering",
+      "targetUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-84d9c082",
+      "category": "status",
+      "commentary": "**Upgraded Profile About / Bio to Markdown with formatting toolbar, Raw/Preview toggle, and safe rendering across all site templates**\n\n- Context: webring-studio — Profile & Identity view (`About / Bio`) and static site generator\n- What happened or what was decided: Replaced the plain bio textarea with the shared `MarkdownField` component (toolbar + Raw/Preview toggle), updated Studio friend cards (`markdownToPlainText`) and community member previews (`renderMarkdown`), and updated the classic `stack` layout plus all 5 social-style templates (`sidebar`, `deck`, `rails`, `grid`, `reel`) to render `profile.bio` via `renderMarkdown`. Added unit and XSS regression tests covering all 6 templates.\n- Why: Keeps bio authoring consistent with posts, album descriptions, and hosted ring rules while using the same safe, HTML-escaping Markdown renderer in both Studio preview and published static pages.\n- Next: Ready for human review in Studio and publishing when ready (`webring-pm`).",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio"
+      ],
+      "createdAt": "2026-12-04T20:20:27.438Z"
+    }
+  ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T17:59:10.646Z",
+    "created": "2026-12-04T20:25:19.327Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "DQzc6DDs8sXnp_4D3lGdHN_rmHoafV9lXj8itQhnIlAqlwmg7nl78x1aMEDfFk2cHhrPGWHcuP6R4xqHDScUDg"
+    "signatureValue": "mh7eP0p0Yng82bltvqWV-aKwlepno0gkNcD5TAbBpN0WL6VTUegE0qz0PQVl_qksPDvI48BhllQ9khhTIBeHDQ"
   }
 }
