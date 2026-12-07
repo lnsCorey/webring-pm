@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nzqyh+EM6puAG2VAUMkiFh3yekM3n3nKN2gkUWSYlww=' 'sha256-FdV2ocKHTaGCAA16d6Tn0ErcA8XJknSeKBI5bogW4Hk='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nzqyh+EM6puAG2VAUMkiFh3yekM3n3nKN2gkUWSYlww=' 'sha256-6qa2WEIl/2teqFyB/Eo2+2nlHEZT7WxOR62AkWIU69w='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
   <title>webring-pm — Federated Profile &amp; Webring</title>
   <link rel="alternate" type="application/json" title="Webring Manifest" href="./api/manifest.json" />
   <link rel="me" href="https://lnsCorey.github.io/webring-pm" />
@@ -1001,7 +1001,7 @@
         try {
           const u = new URL(String(commentCfgObj.hubUrl));
           if (u.protocol === 'https:' || (u.protocol === 'http:' && (u.hostname === 'localhost' || u.hostname === '127.0.0.1'))) {
-            return u.toString().replace(//+$/, '');
+            return u.toString().replace(/\/+$/, '');
           }
         } catch {}
         return '';
