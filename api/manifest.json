@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-07T14:50:10.012Z",
+  "updatedAt": "2026-12-07T14:55:32.149Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -22,7 +22,7 @@
       "sha256": "83858b290cc41aa2126f9503fc803635f64cc1665a120950cb166d398ba7fd8b"
     },
     "profile": {
-      "sha256": "2a9314e9f55c954d1c5856a1ed83b15ca60058557acbb8bf36fdac6c478b33c3"
+      "sha256": "246312d9767e325d391692eb505d3939ede26cd7752116f9e1bb7125f294b1df"
     },
     "albums": {
       "sha256": "df3aba05c30d8e4ada238c22a93f44812728a75994920dd63606e8eebe4f87d9"
@@ -31,13 +31,13 @@
       "sha256": "2c5140dd848486c35346370c3708119166684e3c903c1129f0ca0e0a3ea6e71c"
     },
     "connections": {
-      "sha256": "ccf5468acaf2678592a289f3b6b0e9385b20e10472a40ebe0828d8233df1451a"
+      "sha256": "412318a6b6156c010264eab7b4b8e191f59af0d0e4139eae50137682140c3d85"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T14:50:10.012Z",
+    "created": "2026-12-07T14:55:32.149Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "Q5aSP8omrlf4yb-UfP0Jg-6xzZsoLx85GBXdRESqLOK-tQaEUji3N-HtfXHVKbClH_HJiSmwZM_egzVe4RjZCA"
+    "signatureValue": "xlOj9UvgK2dt6G-stjSZwqey7UrkESKncpTnecBqBraRnstZT3lWSnIteMA78qAmve-3Zx6SM4bxJCTyHyaRAQ"
   }
 }
