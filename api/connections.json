@@ -2,8 +2,20 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-07T14:52:00.299Z",
+  "updatedAt": "2026-12-07T15:16:29.401Z",
   "friends": [
+    {
+      "id": "friend-ef0dd781",
+      "siteUrl": "https://lnscorey.github.io/webring-pm",
+      "did": "did:web:lnscorey.github.io:webring-pm",
+      "displayName": "Codemancer",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:13:08.718Z"
+    },
     {
       "id": "friend-4db3bcde",
       "siteUrl": "https://lines2code.com/social",
@@ -130,8 +142,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T14:52:00.299Z",
+    "created": "2026-12-07T15:16:29.401Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "HL6JVLsLWTZCNRTVkVCtSY5RVCCKS90_BxXoks8_Ex8ckJpTH3fG7NXYs7kuUcbK2mZ_tjy1ac7MPD0MxWVABw"
+    "signatureValue": "Duza2oD7eHJFSU0U9Z23hoEHQz6cweFYzHtT1VR2-0JejCTxAPiOqukuMiqu77IniQ0IJPukK5fhBwd3A2nTAA"
   }
 }

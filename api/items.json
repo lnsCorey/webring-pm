@@ -2,8 +2,25 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-06T16:40:22.897Z",
+  "updatedAt": "2026-12-07T15:16:29.401Z",
   "items": [
+    {
+      "id": "item-920afb73",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-920afb73",
+      "type": "post",
+      "title": "Roadmap Update: Two-Layer Profile Threads & PRs Opened",
+      "targetUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-920afb73",
+      "category": "status",
+      "commentary": "Shipped our two-layer **Profile Conversation Threads** roadmap and opened PRs across the suite:\n\n- **Privacy-first opt-in:** Separated **Publish Peer Comment Threads** (`publishComments`) from back-endorsements (`publishEndorsements`) so users can share followable conversations under their posts without exposing likes/shares.\n- **Static + Live Hub hybrid:** Works offline/peer-to-peer via crawled friend chains, and scales to live community replies via a public Webring Hub (`webring-hub` comment provider).\n- **Docs synced:** Updated `README.md` and Studio's built-in Help for threads, trust badges, agent steering, and workspaces (`webring-studio#41`, `webring-hub-php#32`, `webring-hub-php#33`).",
+      "mediaUrl": "",
+      "tags": [
+        "product",
+        "roadmap",
+        "webring",
+        "threads"
+      ],
+      "createdAt": "2026-12-07T15:08:46.214Z"
+    },
     {
       "id": "item-1d63965d",
       "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-1d63965d",
@@ -122,8 +139,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-06T16:40:22.897Z",
+    "created": "2026-12-07T15:16:29.401Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "9FRjdPK04BCBIJsiWzYAl8K1TywFpKYvF4ImZ91rUHUZTYhPSqnFBK-tphq2Is523OESAUkiM_qEs4XopegaBg"
+    "signatureValue": "89yLx0IHxel2X8EIyzXT_d_i_2u31J9yLqFs0veMwA4xrfazpbLryGcsxi3wb3AV63Bwkm8qA4CcYocgFaCBBA"
   }
 }
