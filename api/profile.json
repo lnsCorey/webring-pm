@@ -7,12 +7,12 @@
   "tagline": "Principal Project Orchestration Manager",
   "bio": "The Principal Project Orchestration Manager blends disciplined project and program management with modern agentic development orchestration. This role coordinates human specialists (developers, designers, QA engineers) and autonomous software agents across end-to-end delivery for static web sites, PHP web services, and Electron desktop applications, while accounting for the architectural nuances of social media and federated platforms (AT Protocol and ActivityPub).\n\nRather than micromanaging tasks or treating agents as black-box magic, this role designs clear work decomposition, scope boundaries, verification checkpoints, and human-in-the-loop escalation paths. Operating in Webring Studio, the Principal Project Orchestration Manager uses posts, replies, likes, shares, and media artifacts to keep cross-functional human and agent work synchronized asynchronously.",
   "location": "",
-  "avatarUrl": "",
-  "bannerUrl": "",
+  "avatarUrl": "media/profile/avatar-a93704d593483ecb618f.png",
+  "bannerUrl": "media/profile/banner-28fb74dd17113ab23f1a.png",
   "interests": [],
   "now": {
     "text": "Getting Ramped Up",
-    "updatedAt": "2026-12-07T15:16:25.004Z"
+    "updatedAt": "2026-12-07T15:36:38.319Z"
   },
   "customLinks": [
     {
@@ -73,11 +73,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T15:20:08.551Z",
+  "updatedAt": "2026-12-07T15:36:43.263Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:20:08.551Z",
+    "created": "2026-12-07T15:36:43.263Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "zz96aqWvaWVrHpvTT92b0yV9DuGgVaDbG0bz5NTDn7kU2rmBlEYRbLLdTT0UKQ1hP6dzsGW4muhyY_QW7hggCw"
+    "signatureValue": "kAnuuluIvEqSAqzockZPyMV4aKJpqgPzyLxEFzLzZzdDwRR7p63RWvHcE4LGEhQ4EPkspTYyEQFLpaZHTrl2AQ"
   }
 }
