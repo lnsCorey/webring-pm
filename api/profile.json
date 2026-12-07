@@ -24,7 +24,7 @@
       "url": "./.well-known/did.json"
     }
   ],
-  "theme": "cyber-terminal",
+  "theme": "neo-webring",
   "layout": [
     {
       "id": "default-items",
@@ -73,11 +73,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T15:16:29.401Z",
+  "updatedAt": "2026-12-07T15:20:08.551Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:16:29.401Z",
+    "created": "2026-12-07T15:20:08.551Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "HW_nDyfnsk2W1gsz-RKzWIQ2HuKRAMlc2FrkJCMYBykhwjF44QS_lBcruprDcqB69TMzYhGNE71_Sot_f8jQDg"
+    "signatureValue": "zz96aqWvaWVrHpvTT92b0yV9DuGgVaDbG0bz5NTDn7kU2rmBlEYRbLLdTT0UKQ1hP6dzsGW4muhyY_QW7hggCw"
   }
 }
