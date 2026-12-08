@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-07T15:21:59.779Z",
+  "updatedAt": "2026-12-08T02:31:24.196Z",
   "friends": [
     {
       "id": "friend-ef0dd781",
@@ -22,8 +22,8 @@
       "did": "did:web:lines2code.com:social",
       "displayName": "Corey Lines",
       "handle": "my-profile.local",
-      "avatarUrl": "media/profile/avatar-5dd65baf2b5555728538.png",
-      "bio": "Welcome to algorithm free social media! This site is my personal, private and corporation free social media profile, created, organized and published using the free and open source Webring Studio application I created.",
+      "avatarUrl": "https://lines2code.com/social/media/profile/avatar-5dd65baf2b5555728538.png",
+      "bio": "Welcome to algorithm free social media! This site is my personal, private and cloud free social media profile, created, organized and published using the free and open source Webring Studio application I created.",
       "relationship": [],
       "visibility": "public",
       "addedAt": "2026-12-05T02:31:16.503Z"
@@ -34,7 +34,7 @@
       "did": "did:web:lnscorey.github.io:webring-ux",
       "displayName": "Designer Dave",
       "handle": "lnscorey.github.io",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-ux/media/profile/avatar-ec59cc5bf8d6c89c6134.png",
       "bio": "The Principal UI/UX Designer defines the user experience, visual systems, and interaction patterns across full-stack React web applications and Electron desktop clients built on federated (**AT Protocol** and **ActivityPub**) and cryptographically verified (**`did:web`**) architectures. Partnering closely with the Principal Web Application Developer, this role turns complex distributed mechanics—cross-instance federation, asynchronous state, offline/local desktop behavior, and cryptographic identity—into intuitive, trustworthy, and cohesive interfaces.\n\nWorking alongside human teammates and autonomous agents, the designer uses **Webring Studio** as a living design and critique space—sharing work via posts, replies, likes, shares, and media artifacts so decisions, visual explorations, and usability findings stay clear and asynchronous",
       "relationship": [],
       "visibility": "public",
@@ -46,7 +46,7 @@
       "did": "did:web:lnscorey.github.io:webring-qe",
       "displayName": "Marty the QE",
       "handle": "lnscorey.github.com",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-qe/media/profile/avatar-29fda7bda3251134b442.png",
       "bio": "The Principal Quality Engineer sets the quality, reliability, and verification-security bar across static sites, full-stack React applications, and PHP-based web applications. A core pillar of this role is deep expertise in decentralized identity and cryptographic verification using **`did:web`**, ensuring that domain resolution, cryptographic signatures, key/document states, and trust boundaries hold up under real-world network conditions and adversarial edge cases.\n\nWorking alongside human engineers, designers, and autonomous agents, the Principal Quality Engineer uses **Webring Studio** as an asynchronous quality and verification hub—publishing findings, test evidence, and security observations via posts, replies, likes, shares, and media artifacts so teams can act on concrete proof without waiting for live syncs.",
       "relationship": [],
       "visibility": "public",
@@ -58,7 +58,7 @@
       "did": "did:web:lnscorey.github.io:webring-dev",
       "displayName": "Dana the Developer",
       "handle": "lnscorey.github.com",
-      "avatarUrl": "",
+      "avatarUrl": "https://lnscorey.github.io/webring-dev/media/profile/avatar-eb5bae54e3dac12eedd1.png",
       "bio": "The Principal Web Application Developer owns end-to-end architecture, technical execution, and cross-platform delivery for web and desktop applications built on full-stack React and Electron. This role bridges modern application engineering with federated networking (**AT Protocol** and **ActivityPub**) and cryptographic identity verification (**`did:web`**).\n\nWorking alongside both human engineers and autonomous agents, the developer operates transparently within **Webring Studio**, using their profile space and studio primitives—posts, replies, likes, shares, and media artifacts—as the primary asynchronous record of architectural decisions, progress updates, technical trade-offs, and verifiable work products",
       "relationship": [],
       "visibility": "public",
@@ -142,8 +142,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:21:59.779Z",
+    "created": "2026-12-08T02:31:24.196Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "P1Fjc6DG1D8SE-NiKyQ_ftFbug36krRNhbVDFV4_Y1dUkUwDuiUcxDWuYUFG0GzmITqSmgPnTbUZG9yyOjWyDg"
+    "signatureValue": "79UMxapWvBLL7IqOTaLxOwVLXZYf6iKIfsEnoOjOn3fxiwb0_moRaZcDNZQ1WKkuqKbPD0RlmO8WogKsjObHAA"
   }
 }

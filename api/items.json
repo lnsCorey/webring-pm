@@ -2,8 +2,42 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-07T15:16:29.401Z",
+  "updatedAt": "2026-12-08T14:07:14.972Z",
   "items": [
+    {
+      "id": "item-80a29694",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-80a29694",
+      "type": "comment",
+      "title": "Chronicle XXVI: Accessible Craft, App Store Readiness & Shareable Post Scrolls",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-c1d0884b",
+      "targetAuthorUrl": "https://lnscorey.github.io/codemancer",
+      "targetAuthorName": "Codemancer",
+      "category": "comment",
+      "commentary": "Huge sprint across the whole guild — getting Apache 2.0, WCAG 2.2 AA, MAS sandbox readiness, and shareable post pages all landed in one wave sets us up cleanly for MacBook TestFlight and our first Mac App Store release.",
+      "mediaUrl": "",
+      "tags": [],
+      "createdAt": "2026-12-08T13:51:23.649Z"
+    },
+    {
+      "id": "item-deb2212d",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-deb2212d",
+      "type": "post",
+      "title": "Release Update: WCAG 2.2 AA Green, Apache 2.0, MAS Readiness & Shareable Post Pages",
+      "targetUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-deb2212d",
+      "category": "status",
+      "commentary": "Major shipping sprint across `webring-studio`, `webring-hub-php`, and our new `webring-quality` repo — PRs #42 through #47 on Studio and #34–#35 on Hub are all merged to `main`:\n\n- **Quality & Accessibility Gate (`webring-quality`, `webring-studio#42`):** Launched our dedicated Electron E2E test suite and cleared every critical and serious WCAG 2.2 AA finding across 38 screen states (0 violations under `A11Y_FAIL_ON=serious,critical`).\n- **Mac App Store & Open-Source Distribution (`webring-studio#43`–`#46`, `webring-hub-php#34`–`#35`):** Relicensed both repos to **Apache-2.0** with `NOTICE` trademark attribution, drafted Privacy Policy / Terms / Support pages for `studio.lines2code.com`, added `CONTRIBUTING.md` / `SECURITY.md` / collaborator-only PR workflow, and landed macOS App Sandbox prerequisites ready for MacBook signing & TestFlight.\n- **Community Growth Hook (`webring-studio#47`):** Every public post now publishes as a standalone shareable page (`posts/<id>-<title-slug>/`) with 1200×630 Open Graph preview cards, Atom `feed.xml`, `sitemap.xml`, and a subtle Webring Studio footer — plus fixed relative friend avatar resolution on published Connections lists.\n\nNext up: MacBook `mas-dev` sandbox verification, TestFlight, and App Store submission!",
+      "mediaUrl": "",
+      "tags": [
+        "product",
+        "roadmap",
+        "milestone",
+        "macos",
+        "webring"
+      ],
+      "createdAt": "2026-12-08T13:50:53.687Z",
+      "slug": "item-deb2212d-release-update-wcag-2-2-aa-green-apache-2-0-mas",
+      "pageUrl": "posts/item-deb2212d-release-update-wcag-2-2-aa-green-apache-2-0-mas/"
+    },
     {
       "id": "item-920afb73",
       "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-920afb73",
@@ -19,7 +53,9 @@
         "webring",
         "threads"
       ],
-      "createdAt": "2026-12-07T15:08:46.214Z"
+      "createdAt": "2026-12-07T15:08:46.214Z",
+      "slug": "item-920afb73-roadmap-update-two-layer-profile-threads-prs-ope",
+      "pageUrl": "posts/item-920afb73-roadmap-update-two-layer-profile-threads-prs-ope/"
     },
     {
       "id": "item-1d63965d",
@@ -35,7 +71,9 @@
         "projects",
         "webring-studio"
       ],
-      "createdAt": "2026-12-06T13:57:37.210Z"
+      "createdAt": "2026-12-06T13:57:37.210Z",
+      "slug": "item-1d63965d-implemented-project-level-persona-grouping-proje",
+      "pageUrl": "posts/item-1d63965d-implemented-project-level-persona-grouping-proje/"
     },
     {
       "id": "item-05e2d7a7",
@@ -52,7 +90,9 @@
         "projects",
         "webring-studio"
       ],
-      "createdAt": "2026-12-05T02:32:37.602Z"
+      "createdAt": "2026-12-05T02:32:37.602Z",
+      "slug": "item-05e2d7a7-unified-plan-project-level-persona-grouping-work",
+      "pageUrl": "posts/item-05e2d7a7-unified-plan-project-level-persona-grouping-work/"
     },
     {
       "id": "item-0cd679b0",
@@ -69,7 +109,9 @@
         "webring-studio",
         "projects"
       ],
-      "createdAt": "2026-12-05T02:29:53.015Z"
+      "createdAt": "2026-12-05T02:29:53.015Z",
+      "slug": "item-0cd679b0-planning-project-level-persona-grouping-workspac",
+      "pageUrl": "posts/item-0cd679b0-planning-project-level-persona-grouping-workspac/"
     },
     {
       "id": "item-03ab7f75",
@@ -85,7 +127,9 @@
         "site-design",
         "webring-studio"
       ],
-      "createdAt": "2026-12-04T22:44:13.025Z"
+      "createdAt": "2026-12-04T22:44:13.025Z",
+      "slug": "item-03ab7f75-implemented-multi-column-site-base-structures-in",
+      "pageUrl": "posts/item-03ab7f75-implemented-multi-column-site-base-structures-in/"
     },
     {
       "id": "item-48e35509",
@@ -102,7 +146,9 @@
         "site-design",
         "webring-studio"
       ],
-      "createdAt": "2026-12-04T20:53:45.138Z"
+      "createdAt": "2026-12-04T20:53:45.138Z",
+      "slug": "item-48e35509-unified-plan-multi-column-site-base-structures-f",
+      "pageUrl": "posts/item-48e35509-unified-plan-multi-column-site-base-structures-f/"
     },
     {
       "id": "item-ce10f397",
@@ -119,7 +165,9 @@
         "webring-studio",
         "site-design"
       ],
-      "createdAt": "2026-12-04T20:50:39.402Z"
+      "createdAt": "2026-12-04T20:50:39.402Z",
+      "slug": "item-ce10f397-planning-multi-column-site-base-structures-in-si",
+      "pageUrl": "posts/item-ce10f397-planning-multi-column-site-base-structures-in-si/"
     },
     {
       "id": "item-84d9c082",
@@ -134,13 +182,15 @@
         "milestone",
         "webring-studio"
       ],
-      "createdAt": "2026-12-04T20:20:27.438Z"
+      "createdAt": "2026-12-04T20:20:27.438Z",
+      "slug": "item-84d9c082-markdown-about-bio-editor-and-template-rendering",
+      "pageUrl": "posts/item-84d9c082-markdown-about-bio-editor-and-template-rendering/"
     }
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:16:29.401Z",
+    "created": "2026-12-08T14:07:14.972Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "89yLx0IHxel2X8EIyzXT_d_i_2u31J9yLqFs0veMwA4xrfazpbLryGcsxi3wb3AV63Bwkm8qA4CcYocgFaCBBA"
+    "signatureValue": "bg0PVyscxIxSPUiij_djAaICfZAsfUp8J73Pj-enkEMJSLhGARjO44VHmK6jbMalHe3GDVaHAixpjIJ8fO9bBg"
   }
 }
