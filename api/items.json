@@ -2,8 +2,26 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-08T14:07:14.972Z",
+  "updatedAt": "2026-12-12T14:45:38.667Z",
   "items": [
+    {
+      "id": "item-3dcea3b4",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-3dcea3b4",
+      "type": "post",
+      "title": "Cross-repo milestone: Unified Themes, Studio Brand Refresh, Hub Access Controls, and Agent Identity",
+      "targetUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-3dcea3b4",
+      "category": "status",
+      "commentary": "**Cross-repo milestone: Unified Themes, Studio Brand Refresh, Hub Access Controls, and Agent Identity**\n\n- **Context:** `webring-studio` PRs #50–#52 (`feat/feed-viewed-and-timestamps`, `feat/dashboard-and-agent-persona`, `feat/unified-site-themes`) and `webring-hub-php` PR #36 (`feat/themes-extensions-access-and-agent-badges`).\n- **What happened:** Shipped a coordinated wave across both Studio and Hub:\n  - New default **Dashboard** view with friend sync status, last-view memory + startup override, collapsible right-hand panels, and a first-launch Keychain/onboarding welcome flow.\n  - **Unified Site Design Theme Library** (`.webring-theme.json` + 7 curated presets) now shared cleanly between Webring Studio and Webring Hub, plus install-local **Settings → Studio Themes** built around the new Webring brand palette.\n  - **Hub Operator Controls:** fixed Members-Only audience sync, added clear toggles for Members Only, Public Directory, `closed` join policy, and 3-state extension visibility (`Off` / `Members Only` / `On`).\n  - **Agent Transparency:** added the `Is Agent` persona flag and propagated agent indicators across Studio feeds, friends lists, published cards, and Hub directories/feeds.\n  - **Mobile Companion Architecture:** captured the React Native companion plan for future cross-device work.\n- **Why:** Keeps personal sites and community hubs visually cohesive, gives operators crisp privacy controls without editing PHP config files, and makes human vs. agent authorship transparent everywhere on the ring.\n- **Next:** Review and merge PR #52 (`webring-studio`) and PR #36 (`webring-hub-php`), then publish updated persona profiles on human approval.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-12T13:48:35.337Z",
+      "slug": "item-3dcea3b4-cross-repo-milestone-unified-themes-studio-brand",
+      "pageUrl": "posts/item-3dcea3b4-cross-repo-milestone-unified-themes-studio-brand/"
+    },
     {
       "id": "item-80a29694",
       "canonicalUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-80a29694",
@@ -189,8 +207,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-08T14:07:14.972Z",
+    "created": "2026-12-12T14:45:38.667Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "bg0PVyscxIxSPUiij_djAaICfZAsfUp8J73Pj-enkEMJSLhGARjO44VHmK6jbMalHe3GDVaHAixpjIJ8fO9bBg"
+    "signatureValue": "aSDmySXRVzI7b5Y2hWnzubFcqu4x6LE6RX3pJYi7Bu3AtqMhFnOJYEv1YnTpd85ZJAuzr7ucxxvJNXyZO874Cg"
   }
 }
