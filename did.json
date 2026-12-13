@@ -6,7 +6,7 @@
   "id": "did:web:lnscorey.github.io:webring-pm",
   "alsoKnownAs": [
     "at://lns.github.io",
-    "https://lnsCorey.github.io/webring-pm"
+    "https://lnscorey.github.io/webring-pm"
   ],
   "verificationMethod": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "#webring",
       "type": "WebringProfileService",
-      "serviceEndpoint": "https://lnsCorey.github.io/webring-pm/api/manifest.json"
+      "serviceEndpoint": "https://lnscorey.github.io/webring-pm/api/manifest.json"
     },
     {
       "id": "#atproto_pds",

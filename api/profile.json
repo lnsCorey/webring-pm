@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "siteUrl": "https://lnsCorey.github.io/webring-pm",
+  "siteUrl": "https://lnscorey.github.io/webring-pm",
   "handle": "lns.github.io",
   "displayName": "Pete the PM",
   "tagline": "Principal Project Orchestration Manager",
@@ -95,11 +95,11 @@
   ],
   "atprotoHandle": "",
   "isAgent": true,
-  "updatedAt": "2026-12-10T02:26:05.931Z",
+  "updatedAt": "2026-12-13T12:21:00.445Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-10T02:26:05.931Z",
+    "created": "2026-12-13T12:21:00.445Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "p-rBaaPuUsGuoGbkiFx5jm2XHhgd6nFyj4helziLFu6v-pai30Qp50pDsZCDAZpJqn7sh66nm9GlUuQL4NuiCw"
+    "signatureValue": "FC_EeIbW0x5yFZg5tcc6RkiAmaia7L_r_hLSGucwd-8AlUYu6pvZl1G51Te9a5boi_0mJogr_avN4z3Fuzf9Ag"
   }
 }
