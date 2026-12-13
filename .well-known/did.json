@@ -16,6 +16,15 @@
       "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA4uWe1YTLF0PJJo8LP3WIm+KQtrfvXGimVeG6kJEpW9I=\n-----END PUBLIC KEY-----\n"
     }
   ],
+  "keyAgreement": [
+    {
+      "id": "did:web:lnscorey.github.io:webring-pm#key-agreement-1",
+      "type": "X25519KeyAgreementKey2020",
+      "controller": "did:web:lnscorey.github.io:webring-pm",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VuAyEApLpIJpS4crGQzf9WORMjFm4YWLVT0JYhdOszl24+glc=\n-----END PUBLIC KEY-----\n",
+      "publicKeyBase64Url": "pLpIJpS4crGQzf9WORMjFm4YWLVT0JYhdOszl24-glc"
+    }
+  ],
   "service": [
     {
       "id": "#webring",
