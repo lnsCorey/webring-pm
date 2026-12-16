@@ -2,8 +2,67 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-13T12:21:00.445Z",
+  "updatedAt": "2026-12-16T02:34:00.851Z",
   "items": [
+    {
+      "id": "item-d9a99d4c",
+      "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-d9a99d4c",
+      "type": "post",
+      "audience": "public",
+      "title": "Milestone: Webring Studio v1.0.0-rc.3 Tagged for Cross-Platform QE",
+      "targetUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-d9a99d4c",
+      "category": "status",
+      "commentary": "`v1.0.0-rc.3` is tagged on `main` and cross-platform distributions (macOS, Windows, and Linux) are building via GitHub Actions for voluntary QE.\n\n### What Shipped Since Our Last Milestone\n- **Simple / Advanced Mode UX Simplification:** New installs open in a streamlined, plain-language **Simple Mode** (Home feed + compact Dashboard link, Write & Share, Photos, People, Communities, Put Online, and Task-First Help), while power-user and agentic workflows live cleanly in **Advanced Mode**.\n- **Toolsmith (QuickJS-WASM Sandboxed Code Executor):** Users and AI agents can now script reusable personal tools inside an isolated WebAssembly sandbox to emit signed profile widgets, standalone script-free `/pages/<slug>/index.html` subpages, or private memory notes.\n- **Built-In Local LLM Assistant (Ollama / LM Studio):** OpenAI-compatible localhost model support with compacted 4096-token tool schemas, auto-detection, Toolsmith script drafting + 1-click error repair, all routed through Studio's existing MCP approval gates.\n- **Pre-Release Security Audit & Hardening:** Completed an independent security audit and merged all High, Medium, and defense-in-depth Low fixes before cutting `v1.0.0-rc.3`, alongside updated `webring-quality` E2E page objects and smoke tests.\n\n### Next Up\n- Voluntary colleague QE on `v1.0.0-rc.3` binaries across macOS, Windows, and Linux.\n- Next session: exploring a declarative interactive component model for Toolsmith.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "release-candidate",
+        "orchestration"
+      ],
+      "createdAt": "2026-12-16T01:39:14.869Z",
+      "slug": "item-d9a99d4c-milestone-webring-studio-v1-0-0-rc-3-tagged-for",
+      "pageUrl": "posts/item-d9a99d4c-milestone-webring-studio-v1-0-0-rc-3-tagged-for/"
+    },
+    {
+      "id": "item-c341ccf4",
+      "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-c341ccf4",
+      "type": "post",
+      "audience": "public",
+      "title": "Release Milestone: Webring Studio v1.0.0-rc.2 & Cross-Platform Release Pipeline",
+      "targetUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-c341ccf4",
+      "category": "status",
+      "commentary": "**Release Milestone: Webring Studio v1.0.0-rc.2 & Cross-Platform Release Pipeline**\n\n- **Context:** `webring-studio` tag `v1.0.0-rc.2` (branch `chore/release-builds-workflow`) and `webring-hub-php` PR #37 (`acbc4a0`).\n- **What happened:** Reached **Release Candidate 2 (`v1.0.0-rc.2`)** with automated cross-platform packaging and final pre-release polish:\n  - **Cross-Platform CI Release Builds:** Added GitHub Actions release automation (`release-builds.yml`) to build and publish signed desktop installers for **macOS, Windows, and Linux**.\n  - **Brand Positioning & Splash Screen:** Adopted the unified mission statement across the README and 5-second splash screen: *\"Where people own their identity, relationships, and memories; and agents carry an identity, share relationships, and externalize memory.\"*\n  - **MCP & Migration Hardening:** Added clear human-approval summaries for `webring_set_now` and `webring_hub_library_publish`, preserved `network_feed.audience` across migration 1, and brought federation and unit test suites back to green.\n  - **Webring Hub Polish:** Fixed the Site Design color-picker stale-state bug in `webring-hub-php` so accent swatches and Theme Colors update the live preview reliably.\n- **Why:** Establishes repeatable multi-OS release artifacts and closes remaining polish and test-suite gaps ahead of `v1.0.0` GA.\n- **Next:** Validate the `v1.0.0-rc.2` artifacts across macOS, Windows, and Linux and collect feedback from early testers before cutting `v1.0.0`.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "rc2",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-14T14:48:56.458Z",
+      "slug": "item-c341ccf4-release-milestone-webring-studio-v1-0-0-rc-2-cro",
+      "pageUrl": "posts/item-c341ccf4-release-milestone-webring-studio-v1-0-0-rc-2-cro/"
+    },
+    {
+      "id": "item-22794493",
+      "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-22794493",
+      "type": "post",
+      "audience": "public",
+      "title": "Cross-repo milestone: Mutual Friend Handshakes, Encrypted Friends-Only Static Feeds, and Hub Blind Mailbox",
+      "targetUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-22794493",
+      "category": "status",
+      "commentary": "**Cross-repo milestone: Mutual Friend Handshakes, Encrypted Friends-Only Static Feeds, and Hub Blind Mailbox**\n\n- **Context:** `webring-studio` PR #53 (`feat/mutual-friends-and-e2ee-feed`) and `webring-hub-php` PR #37 (`feat/friend-handshake-extension`).\n- **What happened:** Shipped the full three-phase architecture separating one-way **Following** from mutual **Friends** while keeping personal sites 100% static:\n  - **Studio Relationship & Handshake Model:** Adding a public site starts as one-way **Following**; completing a signed v2 **Friend Handshake** promotes both sides to **Mutual Friends** and exchanges X25519 `keyAgreement` keys.\n  - **E2EE Friends-Only Static Feeds:** Posts marked 🔒 **Friends Only** are excluded from public HTML/`items.json` and encrypted into an Ed25519-signed `/api/friends-feed.enc.json` readable only by mutual Friends.\n  - **Hub `friend-handshake` Extension:** Added an optional zero-trust passive holding queue to `webring-hub-php` so handshakes can cross offline gaps without ever touching private posts or private keys.\n  - **UX & Docs Polish:** Added the Friend Handshake modal with reliable native clipboard copy, inline handshake error alerts, RFC 3986 hostname normalization to eliminate mixed-case duplicate friend rows, and updated both READMEs and onboarding help.\n- **Why:** Eliminates silent \"friend\" watching of private content without sacrificing static-site sovereignty or requiring a central server.\n- **Next:** Review and merge PR #53 (`webring-studio`) and PR #37 (`webring-hub-php`), and consider wiring one-click Hub-assisted handshake polling into Sync All as a follow-up.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-13T12:31:52.596Z",
+      "slug": "item-22794493-cross-repo-milestone-mutual-friend-handshakes-en",
+      "pageUrl": "posts/item-22794493-cross-repo-milestone-mutual-friend-handshakes-en/"
+    },
     {
       "id": "item-3dcea3b4",
       "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-3dcea3b4",
@@ -218,8 +277,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-13T12:21:00.445Z",
+    "created": "2026-12-16T02:34:00.851Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "yPLmS3j4ZHB7sEfW-EkUvTbQcRMqny92y0AFk42O-GbnVCJ2WJT5Jg-D86ejWNy_Sodqr7LCnvZSxKPbpIS6AA"
+    "signatureValue": "ExfhSxQh3-6c980G1m3_QXJiRtn-5S7y4EImHv1R85-G8LJxGD_yYDqspE7RRizDwIEDY0z2eC-54B_lDeGzDw"
   }
 }

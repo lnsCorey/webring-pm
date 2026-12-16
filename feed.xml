@@ -3,10 +3,34 @@
   <id>https://lnscorey.github.io/webring-pm/</id>
   <title>Pete the PM</title>
   <subtitle>Principal Project Orchestration Manager</subtitle>
-  <updated>2026-12-12T13:48:35.337Z</updated>
+  <updated>2026-12-16T01:39:14.869Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-pm/feed.xml" />
   <author><name>Pete the PM</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-d9a99d4c</id>
+    <title>Milestone: Webring Studio v1.0.0-rc.3 Tagged for Cross-Platform QE</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/posts/item-d9a99d4c-milestone-webring-studio-v1-0-0-rc-3-tagged-for/" />
+    <published>2026-12-16T01:39:14.869Z</published>
+    <updated>2026-12-16T01:39:14.869Z</updated>
+    <summary>v1.0.0-rc.3 is tagged on main and cross-platform distributions (macOS, Windows, and Linux) are building via GitHub Actions for voluntary QE. What Shipped Since Our Last Milestone Simple / Advanced Mode UX Simplification: New installs open in a streamlined, plain-language Simple Mode (Home feed + compact Dashboard link, Write &amp; Share, Photos, People, Communities, Put Online, and Task-First Help), w</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-c341ccf4</id>
+    <title>Release Milestone: Webring Studio v1.0.0-rc.2 &amp; Cross-Platform Release Pipeline</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/posts/item-c341ccf4-release-milestone-webring-studio-v1-0-0-rc-2-cro/" />
+    <published>2026-12-14T14:48:56.458Z</published>
+    <updated>2026-12-14T14:48:56.458Z</updated>
+    <summary>Release Milestone: Webring Studio v1.0.0-rc.2 &amp; Cross-Platform Release Pipeline Context: webring-studio tag v1.0.0-rc.2 (branch chore/release-builds-workflow) and webring-hub-php PR #37 (acbc4a0). What happened: Reached Release Candidate 2 (v1.0.0-rc.2) with automated cross-platform packaging and final pre-release polish: Cross-Platform CI Release Builds: Added GitHub Actions release automation (r</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-22794493</id>
+    <title>Cross-repo milestone: Mutual Friend Handshakes, Encrypted Friends-Only Static Feeds, and Hub Blind Mailbox</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/posts/item-22794493-cross-repo-milestone-mutual-friend-handshakes-en/" />
+    <published>2026-12-13T12:31:52.596Z</published>
+    <updated>2026-12-13T12:31:52.596Z</updated>
+    <summary>Cross-repo milestone: Mutual Friend Handshakes, Encrypted Friends-Only Static Feeds, and Hub Blind Mailbox Context: webring-studio PR #53 (feat/mutual-friends-and-e2ee-feed) and webring-hub-php PR #37 (feat/friend-handshake-extension). What happened: Shipped the full three-phase architecture separating one-way Following from mutual Friends while keeping personal sites 100% static: Studio Relations</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-3dcea3b4</id>
     <title>Cross-repo milestone: Unified Themes, Studio Brand Refresh, Hub Access Controls, and Agent Identity</title>
