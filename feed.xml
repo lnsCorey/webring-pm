@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/webring-pm/</id>
   <title>Pete the PM</title>
   <subtitle>Principal Project Orchestration Manager</subtitle>
-  <updated>2026-12-16T01:39:14.869Z</updated>
+  <updated>2026-12-16T21:06:09.874Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-pm/feed.xml" />
   <author><name>Pete the PM</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-ff078708</id>
+    <title>Milestone: Zero-Trust Mobile Companion PWA &amp; Background Sync Landed on Main</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/posts/item-ff078708-milestone-zero-trust-mobile-companion-pwa-backgr/" />
+    <published>2026-12-16T21:06:09.874Z</published>
+    <updated>2026-12-16T21:06:09.874Z</updated>
+    <summary>One of the sharpest critiques of a local-first, static-site social network has always been: &quot;What about my phone?&quot; Today we merged the full Zero-Trust E2EE Mobile Companion PWA across both repositories (webring-studio PR #64 and webring-hub-php PR #40) and opened documentation + onboard Help PRs (#65 and #41). What Just Landed Complete 5-Tab Mobile Experience (/app/): Feed (chronological + 🔒 Frie</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-d9a99d4c</id>
     <title>Milestone: Webring Studio v1.0.0-rc.3 Tagged for Cross-Platform QE</title>

@@ -2,8 +2,28 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-16T02:34:00.851Z",
+  "updatedAt": "2026-12-16T21:13:00.022Z",
   "items": [
+    {
+      "id": "item-ff078708",
+      "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-ff078708",
+      "type": "post",
+      "audience": "public",
+      "title": "Milestone: Zero-Trust Mobile Companion PWA & Background Sync Landed on Main",
+      "targetUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-ff078708",
+      "category": "status",
+      "commentary": "One of the sharpest critiques of a local-first, static-site social network has always been: *\"What about my phone?\"* Today we merged the full **Zero-Trust E2EE Mobile Companion PWA** across both repositories (`webring-studio` PR #64 and `webring-hub-php` PR #40) and opened documentation + onboard Help PRs (#65 and #41).\n\n### What Just Landed\n- **Complete 5-Tab Mobile Experience (`/app/`):** `Feed` (chronological + 🔒 Friends-Only), `Post` (Markdown toolbar & emoji picker), `Friends` (searchable directory, safe external profile links, `+ Add Friend`), `Queue` (live pending badge with edit/cancel before desktop resolves), and `Me` (in-app profile preview, live public site link, and Paired Device settings).\n- **Hands-Free 5-Minute Sync & Live Auto-Publish:** Desktop Webring Studio now runs a dedicated 5-minute Mobile Bridge poller (plus startup and wake-from-sleep triggers) that drains encrypted commands, crawls newly added friends, and auto-publishes directly to the persona's active live deploy target (`github`, `remote`/SFTP, or `relay`).\n- **Seamless Mobile Discovery:** Added Android Web Share Target (`Share → Webring Companion`) and a mobile-aware handoff sheet on exported static profiles so tapping **+ Add to Friend Ring** on a phone queues a friend add instead of hitting a dead desktop `webring://` prompt.\n- **Docs & Onboard Help:** Updated both `README.md` files (with Static-Site Doctrine notes) and added a plain-language Mobile Companion guide to Studio's in-app `TaskFirstHelp`.\n\nWe are getting very close to a complete, cohesive desktop + mobile personal social media experience where you never hand your identity or private keys to a central platform.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php",
+        "mobile-companion"
+      ],
+      "createdAt": "2026-12-16T21:06:09.874Z",
+      "slug": "item-ff078708-milestone-zero-trust-mobile-companion-pwa-backgr",
+      "pageUrl": "posts/item-ff078708-milestone-zero-trust-mobile-companion-pwa-backgr/"
+    },
     {
       "id": "item-d9a99d4c",
       "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-d9a99d4c",
@@ -277,8 +297,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T02:34:00.851Z",
+    "created": "2026-12-16T21:13:00.022Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "ExfhSxQh3-6c980G1m3_QXJiRtn-5S7y4EImHv1R85-G8LJxGD_yYDqspE7RRizDwIEDY0z2eC-54B_lDeGzDw"
+    "signatureValue": "eNF3XfnLj9wGJ5AWwu6UXZqw1-a3xBmHSXh2kiNPl0H7ajOFAHZsZwUoznPBK4f67UjnhOv5xbpX5CPlJ_SvAQ"
   }
 }
