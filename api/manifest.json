@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-16T21:13:00.022Z",
+  "updatedAt": "2026-12-16T21:16:11.273Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -31,13 +31,13 @@
       "sha256": "09e3a5ebeaa652285da940ad0ee0499582f81b3e2f5ce80872aa7fa8ae96a8a1"
     },
     "connections": {
-      "sha256": "036fbf2df3006739c316f08595f8e98241e9baebeb47a4e140e504eff191eafc"
+      "sha256": "cc1597ff446b4a1539039e66354278a9e8777f507ecc4deb6225c55e65d8ffa1"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T21:13:00.022Z",
+    "created": "2026-12-16T21:16:11.273Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "3JFEKJY5uVoiaXGULsaO4Lm4JSzbDLRb99YxTJuzY1NcriPQGHv5JQq0rcq1v0Jwch3Y2aHfMcJXvRhAjN4pAA"
+    "signatureValue": "7aKhBwycBL6CTO5XUEwIEQypQZ1cQEl7UCrKE_g6jZoSaoQWEfrog0pxllWQH9d1b3G1TkYWWdDSlG6quu1GCQ"
   }
 }
