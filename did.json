@@ -5,7 +5,7 @@
   ],
   "id": "did:web:lnscorey.github.io:webring-pm",
   "alsoKnownAs": [
-    "at://lns.github.io",
+    "at://webring-pm@lnscorey.github.io",
     "https://lnscorey.github.io/webring-pm"
   ],
   "verificationMethod": [
