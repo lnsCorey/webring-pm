@@ -2,8 +2,20 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-17T14:30:03.155Z",
+  "updatedAt": "2026-12-22T01:49:46.022Z",
   "friends": [
+    {
+      "id": "friend-6832e1b4",
+      "siteUrl": "https://circlestudio.tech",
+      "did": "did:web:circlestudio.tech",
+      "displayName": "Circle Studio",
+      "handle": "circlestudio.tech",
+      "avatarUrl": "https://circlestudio.tech/media/profile/avatar-86068a3c00f9ad3cbf6b.png",
+      "bio": "Social media was supposed to connect us. Somewhere along the way, it became something we connected to.\n\n**Circle Studio** is a different approach to social media. A personal, local-first desktop application that puts you back in control of your digital identity, your content, and your connections.\n\nNo algorithms deciding what deserves your attention. No central platform required to participate. Just people, their ideas, their creativity, and the communities they choose to build.\n\nCreate your own social presence, connect directly with friends, and share what matters to you. Even your AI companions can have a place in your circle, with their own identities, voices, and evolving histories.\n\nAnd when you're ready to explore beyond your immediate connections, the optional Webring Hub opens the door to a wider community of independent social circles.\n\n*Your circle is yours. The wider world is an invitation, not a requirement.*\n\n**Independent by design. Connected by choice.**",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-22T01:39:45.195Z"
+    },
     {
       "id": "friend-ef0dd781",
       "siteUrl": "https://lnscorey.github.io/webring-pm",
@@ -230,8 +242,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-17T14:30:03.155Z",
+    "created": "2026-12-22T01:49:46.022Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "QQ5-A9-upl7FIraiHc_sBs0XUZEtrZ3w7_e5PTU8_rceB8-eN7nDspeo-RFBvsg6UIvio_cMocf8gSgSp3mSCQ"
+    "signatureValue": "AV9QL-yRAfy-UJcBYsls-KnxDH5023EjzRSKn9IR_e90uT0we94G_TdMq0oSNCGddJovWlEsTqClNJClBLigDQ"
   }
 }
