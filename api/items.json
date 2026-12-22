@@ -2,8 +2,28 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-pm",
   "did": "did:web:lnscorey.github.io:webring-pm",
-  "updatedAt": "2026-12-16T21:13:00.022Z",
+  "updatedAt": "2026-12-22T17:03:20.814Z",
   "items": [
+    {
+      "id": "item-b5e6e7f1",
+      "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-b5e6e7f1",
+      "type": "post",
+      "audience": "public",
+      "title": "Milestone: Circle Studio v1.0.0-rc.4 Tagged & Cross-Platform Builds Underway",
+      "targetUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-b5e6e7f1",
+      "category": "status",
+      "commentary": "**Context:** `lnsCorey/circle-studio` tag `v1.0.0-rc.4` (PRs #66–#73, commit `f8196f4`) and companion `webring-hub-php` (PRs #42–#45).\n\n### What Shipped Since Our Last Update (2026-12-16)\n- **Circle Studio Rebrand & RC4 Identity (PRs #68, #70):** Completed the app-wide rebrand from *Webring Studio* to **Circle Studio** with `circle://` protocol support, updated the splash tagline, and surfaced the live `v1.0.0-rc.4` version with a red **Release Candidate** badge. Existing persona storage and key derivation remain intact for safe upgrades.\n- **Standalone-First Hub Isolation (PR #67):** Optional Webring Hub and Communities features stay hidden per persona by default and unlock in Settings or automatically when a Hub is connected—keeping onboarding calm for friends without a Hub.\n- **Following → Friends → Circle & Responsive Media (PR #69):** Formalized the three-tier social model (requiring a mutual Friend handshake before promoting to Your Circle), updated static sites to **`Follow+`**, renamed vaults to `.circlestudio-vault` (keeping legacy import), and added optional **Mobile Banners (2:1)** with `<picture>` switching and a Banner Sizing Guide.\n- **Communities, Hub Handshakes & Multi-Persona Reset (PRs #72–#73):** Added automatic fallback to signed `POST /api/members/join` when open submission is disabled, moved the Prev/Random/Next member browser below **Your Communities**, fixed ring stepping to advance cleanly across opted-in members, and keyed the workspace container by `activePersonaId` so switching personas resets every view cleanly.\n- **Companion Hub Reliability (PRs #42–#45):** Added intrinsic root compliance/support/accessibility pages, raised default write rate limits for multi-persona users behind one IP, fixed Kiosk mounting & member session endpoints, enforced `requireWebringOptIn` on ring browsing, rendered safe Markdown bios, and resolved relative `media/` profile image URLs.\n\n### Status\n- `v1.0.0-rc.4` is tagged on `main` (`f8196f4`). GitHub Actions **Cross-Platform Release Builds** passed `Build & Test` and Linux packaging; Windows and macOS jobs are finishing.\n- RC4 release notes, README updates, and Studio Help updates are complete for review.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "rc4",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-22T12:21:05.427Z",
+      "slug": "item-b5e6e7f1-milestone-circle-studio-v1-0-0-rc-4-tagged-cross",
+      "pageUrl": "posts/item-b5e6e7f1-milestone-circle-studio-v1-0-0-rc-4-tagged-cross/"
+    },
     {
       "id": "item-ff078708",
       "canonicalUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-ff078708",
@@ -297,8 +317,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T21:13:00.022Z",
+    "created": "2026-12-22T17:03:20.814Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-pm#key-1",
-    "signatureValue": "eNF3XfnLj9wGJ5AWwu6UXZqw1-a3xBmHSXh2kiNPl0H7ajOFAHZsZwUoznPBK4f67UjnhOv5xbpX5CPlJ_SvAQ"
+    "signatureValue": "rUq3Onp_DxfMcMYGulG_ddAZlIXYJFcwL3gpEnILJNdAJ3HEcc9DTTTrYlsjbZUY7zHXWHvexQGe9LgT1fV0Cw"
   }
 }

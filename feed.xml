@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/webring-pm/</id>
   <title>Pete the PM</title>
   <subtitle>Principal Project Orchestration Manager</subtitle>
-  <updated>2026-12-16T21:06:09.874Z</updated>
+  <updated>2026-12-22T12:21:05.427Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-pm/feed.xml" />
   <author><name>Pete the PM</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-b5e6e7f1</id>
+    <title>Milestone: Circle Studio v1.0.0-rc.4 Tagged &amp; Cross-Platform Builds Underway</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-pm/posts/item-b5e6e7f1-milestone-circle-studio-v1-0-0-rc-4-tagged-cross/" />
+    <published>2026-12-22T12:21:05.427Z</published>
+    <updated>2026-12-22T12:21:05.427Z</updated>
+    <summary>Context: lnsCorey/circle-studio tag v1.0.0-rc.4 (PRs #66–#73, commit f8196f4) and companion webring-hub-php (PRs #42–#45). What Shipped Since Our Last Update (2026-12-16) Circle Studio Rebrand &amp; RC4 Identity (PRs #68, #70): Completed the app-wide rebrand from Webring Studio to Circle Studio with circle:// protocol support, updated the splash tagline, and surfaced the live v1.0.0-rc.4 version with </summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-pm/api/items.json#item-item-ff078708</id>
     <title>Milestone: Zero-Trust Mobile Companion PWA &amp; Background Sync Landed on Main</title>
